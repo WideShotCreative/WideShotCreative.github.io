@@ -3,6 +3,7 @@
   const dot = document.querySelector("#status-dot");
   const statusText = document.querySelector("#status-text");
   const lastUpdated = document.querySelector(".last-updated");
+  const currently = document.querySelector("#currently");
   const yearSpan = document.querySelector("#year");
   if (yearSpan) yearSpan.textContent = new Date().getFullYear();
 
@@ -32,9 +33,26 @@
         offline: "Offline on Discord",
       };
       dot.classList.toggle("online", state === "online");
+      const verbs = {
+        0: "Playing",
+        2: "Listening to",
+        3: "Watching",
+        5: "Competing in"
+      };
+
+      const activity = (result.data.activities || []).find((item) => verbs[item.type]);
+
+      if (currently && activity) {
+        currently.textContent = "Now using " + activity.name;
+        currently.hidden = false;
+      } else if (currently) {
+        currently.hidden = true;
+      }
       dot.classList.toggle("idle", state === "idle" || state === "dnd");
       statusText.textContent = labels[state] || "Offline";
     } catch {
+      if (currently) currently.hidden = true;
+
       dot.classList.remove("Online", "Idle");
       statusText.textContent = "Offline";
     }
