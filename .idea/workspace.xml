@@ -5,7 +5,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="ad4273b3-1a84-4cff-a1e9-44319d29e978" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/styles.css" beforeDir="false" afterPath="$PROJECT_DIR$/styles.css" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -24,61 +26,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0733021843269925" />
-      <entry key="MS500" value="1.5929572497054738" />
-      <entry key="S2" value="1.8775176226489485" />
-      <entry key="S5" value="1.9494219348627668" />
-      <entry key="S10" value="1.9928925185824011" />
-      <entry key="S30" value="2.3594618831623517" />
-      <entry key="S60" value="4.139768996651227" />
-      <entry key="M2" value="15.37505449019802" />
-      <entry key="M5" value="52.34592029764003" />
-      <entry key="M10" value="83.19899521477392" />
-      <entry key="M15" value="100.68768206683637" />
-      <entry key="M30" value="136.69488568000466" />
-      <entry key="H1" value="187.25896487876196" />
-      <entry key="H2" value="257.7823974400727" />
-      <entry key="H4" value="338.9852395538284" />
-      <entry key="D1" value="544.0427070662687" />
-      <entry key="W1" value="633.4428618710832" />
+      <entry key="MS100" value="1.0000000012035974" />
+      <entry key="MS500" value="1.016447362001919" />
+      <entry key="S2" value="1.3649572631620925" />
+      <entry key="S5" value="1.9139099975695748" />
+      <entry key="S10" value="2.6731421626800307" />
+      <entry key="S30" value="3.9063568255730656" />
+      <entry key="S60" value="4.398218885863994" />
+      <entry key="M2" value="4.683862685315583" />
+      <entry key="M5" value="4.869673443162551" />
+      <entry key="M10" value="4.934173295196287" />
+      <entry key="M15" value="4.956267374407406" />
+      <entry key="M30" value="5.2142790519021025" />
+      <entry key="H1" value="12.775812550444282" />
+      <entry key="H2" value="57.561513641270565" />
+      <entry key="H4" value="158.07459056301823" />
+      <entry key="D1" value="481.52709729545194" />
+      <entry key="W1" value="626.5651986058798" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="7.931345360087E-312" />
-      <entry key="S2" value="1.678194107906964E-78" />
-      <entry key="S5" value="7.846462626582408E-32" />
-      <entry key="S10" value="3.0777314405564184E-16" />
-      <entry key="S30" value="9.60987157561044E-6" />
-      <entry key="S60" value="0.0043102408217735285" />
-      <entry key="M2" value="0.09244333574074266" />
-      <entry key="M5" value="0.5910714006550786" />
-      <entry key="M10" value="1.2684738100212456" />
-      <entry key="M15" value="2.102629373984458" />
-      <entry key="M30" value="5.807478735394594" />
-      <entry key="H1" value="13.647734831496845" />
-      <entry key="H2" value="25.588955711847532" />
-      <entry key="H4" value="39.269709353736175" />
-      <entry key="D1" value="74.17821422321794" />
-      <entry key="W1" value="89.74781083041054" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="1.7914396890539768E-171" />
+      <entry key="S60" value="5.884964395240758E-86" />
+      <entry key="M2" value="3.4158340249381796E-43" />
+      <entry key="M5" value="1.5801139492259777E-17" />
+      <entry key="M10" value="6.558518308366235E-9" />
+      <entry key="M15" value="6.287030214779237E-6" />
+      <entry key="M30" value="0.010042203974469742" />
+      <entry key="H1" value="0.567520143382301" />
+      <entry key="H2" value="5.218106217634669" />
+      <entry key="H4" value="17.733230665860937" />
+      <entry key="D1" value="64.9727730948305" />
+      <entry key="W1" value="88.06496235401714" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.8416985635360882" />
-      <entry key="MS500" value="1.5167290667721929" />
-      <entry key="S2" value="1.8545803571651513" />
-      <entry key="S5" value="1.9398528613845754" />
-      <entry key="S10" value="1.987930900654355" />
-      <entry key="S30" value="2.3571081744343036" />
-      <entry key="S60" value="4.139173969732837" />
-      <entry key="M2" value="15.450876440298716" />
-      <entry key="M5" value="52.91081006646398" />
-      <entry key="M10" value="84.44511304360779" />
-      <entry key="M15" value="102.7696572632701" />
-      <entry key="M30" value="142.4804570858608" />
-      <entry key="H1" value="200.8822217451168" />
-      <entry key="H2" value="283.34668498009574" />
-      <entry key="H4" value="378.2348908251091" />
-      <entry key="D1" value="618.2146731297865" />
-      <entry key="W1" value="723.1896160606867" />
+      <entry key="MS100" value="0.6643429079172105" />
+      <entry key="MS500" value="0.9368740723854683" />
+      <entry key="S2" value="1.3386943587205373" />
+      <entry key="S5" value="1.8980389511160471" />
+      <entry key="S10" value="2.6605813356541996" />
+      <entry key="S30" value="3.8995260748870693" />
+      <entry key="S60" value="4.394267991929182" />
+      <entry key="M2" value="4.681731139824957" />
+      <entry key="M5" value="4.868780131555204" />
+      <entry key="M10" value="4.9337195766487465" />
+      <entry key="M15" value="4.955969523498906" />
+      <entry key="M30" value="5.224130533990865" />
+      <entry key="H1" value="13.342238193576723" />
+      <entry key="H2" value="62.77455115786485" />
+      <entry key="H4" value="175.7987443010398" />
+      <entry key="D1" value="546.4943944202217" />
+      <entry key="W1" value="714.6291236747346" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -127,7 +129,7 @@
       <workItem from="1794311033335" duration="2924000" />
       <workItem from="1794405527133" duration="32842000" />
       <workItem from="1794843031785" duration="6088000" />
-      <workItem from="1795865980304" duration="8653000" />
+      <workItem from="1795865980304" duration="9426000" />
     </task>
     <servers />
   </component>

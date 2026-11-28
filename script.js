@@ -83,5 +83,22 @@
       stats.hidden = true;
     }
   }
+const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+if ("IntersectionObserver" in window && !reducedMotion) {
+  const sectionObserver = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("is-visible");
+        sectionObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+
+  document.querySelectorAll(".about-section, .work-section, .contact-section").forEach((section) => {
+    sectionObserver.observe(section);
+    section.classList.add("reveal");
+  });
+}
   updateDiscordCard();
 })();
