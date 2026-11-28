@@ -61,3 +61,27 @@
   }
   updateLastUpdated();
 })();
+
+(() => {
+  const INVITE_CODE = "jm29dbYHtE";
+  const stats = document.querySelector("#discord-stats");
+  const members = document.querySelector("#discord-members");
+  const online = document.querySelector("#discord-online");
+  const name = document.querySelector("#discord-name");
+  if (!stats || !members || !online) return;
+
+  async function updateDiscordCard() {
+    try {
+      const response = await fetch(`https://discord.com/api/v10/invites/${INVITE_CODE}?with_counts=true`);
+      if (!response.ok) throw new Error("Invite lookup failed");
+      const data = await response.json();
+      members.textContent = data.approximate_member_count;
+      online.textContent = data.approximate_presence_count;
+      if (name && data.guild && data.guild.name) name.textContent = data.guild.name;
+      stats.hidden = false;
+    } catch {
+      stats.hidden = true;
+    }
+  }
+  updateDiscordCard();
+})();
