@@ -223,3 +223,15 @@ a:focus-visible { outline: 3px solid var(--primary); outline-offset: 4px; }
      font-size: .9rem;
    }
 
+
+/* Discord member list on credits.html */
+.members-updated { color: var(--subtle); font-size: .85rem; }
+.members-role { margin-top: 40px; }
+.members-role:first-child { margin-top: 26px; }
+.members-role h3 { display: flex; align-items: center; gap: 10px; margin: 0 0 14px; font-size: 1.35rem; }
+.role-dot { width: 12px; height: 12px; border-radius: 50%; flex: 0 0 auto; }
+.role-count { color: var(--subtle); font-family: "Rubik", sans-serif; font-size: .8rem; font-weight: 600; }
+.members-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 10px; }
+.member-card { display: flex; align-items: center; gap: 12px; min-width: 0; padding: 10px 14px; border-radius: 17px; background: var(--surface-high); }
+.member-card img { width: 36px; height: 36px; border-radius: 50%; background: var(--surface-low); flex: 0 0 auto; }
+.member-card span { font-weight: 600; overflow-wrap: anywhere; }
