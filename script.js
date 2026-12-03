@@ -64,9 +64,11 @@
   async function updateLastUpdated() {
     if (!lastUpdated) return;
     try {
-      const response = await fetch("https://api.github.com/repos/WideShotCreative/WideShotCreative.github.io/commits/main");
+      const response = await fetch("https://api.github.com/repos/WideShotCreative/WideShotCreative.github.io/commits?per_page=10");
       if (!response.ok) throw new Error("GitHUb request failed");
-      const commit = await response.json();
+      const commits = await response.json();
+      // Skip the member-list bot commits so this shows the last real site change.
+      const commit = commits.find((entry) => !entry.author || entry.author.login !== "github-actions[bot]") || commits[0];
       const date = new Date(commit.commit.committer.date);
       lastUpdated.textContent = "Last updated: " + date.toLocaleDateString("en-GB", {
         day: "numeric",
