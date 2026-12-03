@@ -1,0 +1,99 @@
+{
+  "updated": "2026-12-03T14:37:07+00:00",
+  "roles": [
+    {
+      "role": "Lead Developer",
+      "color": "#97cbff",
+      "members": [
+        {
+          "name": "That_Dark_Cheese.zip",
+          "avatar": "https://cdn.discordapp.com/avatars/968401137290051594/80000d0fb647b5e5295966258634c95a.png?size=64"
+        }
+      ]
+    },
+    {
+      "role": "Community and Socials manager",
+      "color": "#684fa4",
+      "members": [
+        {
+          "name": "[Ship]",
+          "avatar": "https://cdn.discordapp.com/avatars/806191770303856640/b089fc981c07828eaa89fa71a098e937.png?size=64"
+        }
+      ]
+    },
+    {
+      "role": "Programmer",
+      "color": "#965f00",
+      "members": [
+        {
+          "name": "That_Dark_Cheese.zip",
+          "avatar": "https://cdn.discordapp.com/avatars/968401137290051594/80000d0fb647b5e5295966258634c95a.png?size=64"
+        }
+      ]
+    },
+    {
+      "role": "Artist",
+      "color": "#e91e63",
+      "members": [
+        {
+          "name": "[Ship]",
+          "avatar": "https://cdn.discordapp.com/avatars/806191770303856640/b089fc981c07828eaa89fa71a098e937.png?size=64"
+        },
+        {
+          "name": "NomNom",
+          "avatar": "https://cdn.discordapp.com/avatars/1477396738984775702/2a15406c76943136480a68b8f9be0877.png?size=64"
+        },
+        {
+          "name": "Simo462",
+          "avatar": "https://cdn.discordapp.com/avatars/1438395680204001320/0e04126fe6c084f006502e2b8fb2343f.png?size=64"
+        }
+      ]
+    },
+    {
+      "role": "Playtester",
+      "color": "#e67e22",
+      "members": [
+        {
+          "name": "[Ship]",
+          "avatar": "https://cdn.discordapp.com/avatars/806191770303856640/b089fc981c07828eaa89fa71a098e937.png?size=64"
+        },
+        {
+          "name": "NomNom",
+          "avatar": "https://cdn.discordapp.com/avatars/1477396738984775702/2a15406c76943136480a68b8f9be0877.png?size=64"
+        }
+      ]
+    },
+    {
+      "role": "Collaborator",
+      "color": "#1abc9c",
+      "members": [
+        {
+          "name": "[Ship]",
+          "avatar": "https://cdn.discordapp.com/avatars/806191770303856640/b089fc981c07828eaa89fa71a098e937.png?size=64"
+        },
+        {
+          "name": "NomNom",
+          "avatar": "https://cdn.discordapp.com/avatars/1477396738984775702/2a15406c76943136480a68b8f9be0877.png?size=64"
+        },
+        {
+          "name": "Simo462",
+          "avatar": "https://cdn.discordapp.com/avatars/1438395680204001320/0e04126fe6c084f006502e2b8fb2343f.png?size=64"
+        },
+        {
+          "name": "That_Dark_Cheese.zip",
+          "avatar": "https://cdn.discordapp.com/avatars/968401137290051594/80000d0fb647b5e5295966258634c95a.png?size=64"
+        }
+      ]
+    },
+    {
+      "role": "Community",
+      "color": "#f1c40f",
+      "members": [
+        {
+          "name": "[Ship]",
+          "avatar": "https://cdn.discordapp.com/avatars/806191770303856640/b089fc981c07828eaa89fa71a098e937.png?size=64"
+        }
+      ]
+    }
+  ]
+}
