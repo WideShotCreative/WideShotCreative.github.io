@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Credits | Aidan </title>
+    <title>Members | Aidan </title>
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#1a1c1e">
     <link rel="icon" href="assets/WideshotLogoMINI.png" type="image/svg+xml">
@@ -10,6 +10,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@800&family=Oxanium:wght@700;800&family=Rubik:wght@400;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
+    <script src="members.js" defer></script>
 </head>
 <body>
 <header class="topbar">
@@ -17,15 +18,12 @@
 </header>
 <main>
     <section class="page-width credits-section">
-        <p class="section-kicker">Credits:</p>
-        <h2>XDan:</h2>
-        <p class="about-copy">provided an excelent baseline for this website to be built and developed further</p>
-        <p class="about-copy">Check out his website at:</p>
-        <div class="social-links">
-            <a class="social-link pressable" href="https://xdan.cc" target="_blank" rel="noopener noreferrer">
-                <span class="social-link-main"><span>XDan.cc</span></span>
-                <span class="social-link-arrow" aria-hidden="true">&#8599;</span>
-            </a>
+        <p class="section-kicker">The community:</p>
+        <h2>Discord members</h2>
+        <p class="about-copy">Everyone in the WideShot <span>Discord server</span>, grouped by role. The list updates itself every 30 minutes.</p>
+        <p class="about-copy members-updated" id="members-updated"></p>
+        <div id="members-list">
+            <p class="about-copy">Loading the member list&hellip;</p>
         </div>
     </section>
 </main>
