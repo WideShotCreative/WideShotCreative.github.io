@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wideshotcreative.github.io/sitemap.xml
