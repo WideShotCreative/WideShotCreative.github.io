@@ -54,11 +54,11 @@ a:focus-visible { outline: 3px solid var(--primary); outline-offset: 4px; }
 .pressable:active, .pressable.is-pressed { transform: translateY(2px) scale(.97); }
 .profile-frame { width: min(100%, 340px); aspect-ratio: 1; justify-self: center; position: relative; display: grid; place-items: center; }
 .profile-orbit { position: absolute; inset: 5%; border: 1px solid var(--outline); border-radius: 42% 58% 56% 44% / 48% 42% 58% 52%; transform: rotate(-12deg); }
-.profile-image { position: relative; width: 82%; height: 82%; object-fit: contain; border-radius: 34%; background: var(--surface-high); }
+.profile-image { position: relative; width: 82%; height: 82%; object-fit: contain; border-radius: 22%; background: var(--surface-high); }
 .about-section { padding-block: 70px 92px; border-top: 1px solid var(--outline); display: grid; grid-template-columns: 1fr 1fr; gap: 70px; }
 .section-kicker { margin: 0 0 18px; }
 .section-heading h2, .contact-section h2 { margin: 0; font-size: clamp(2rem, 4vw, 3.25rem); line-height: 1.13; }
-.about-logo { display: block; width: clamp(180px, 30vw, 300px); height: auto; border-radius: 22%; }
+.about-logo { display: block; width: clamp(180px, 30vw, 300px); height: auto; border-radius: 34%; }
 .about-copy p { margin: 0 0 16px; }
 .about-copy p:last-child { margin-bottom: 0; }
 .work-section { padding-block: 20px 100px; }
@@ -201,7 +201,8 @@ a:focus-visible { outline: 3px solid var(--primary); outline-offset: 4px; }
   scale: 1.05;
   border-radius: 30px;
 }
-#wideshot .about-copy { align-self: center; }
+#about .about-copy { align-self: center; }
+.discord-actions { display: flex; flex-wrap: wrap; gap: 12px; }
 
 .discord-card { margin-top: 28px; padding: 22px 24px; background: var(--surface); border: 1px solid var(--outline); border-radius: var(--radius-large); }
 .discord-name { margin: 0 0 6px; color: var(--text); font-weight: 700; }
